@@ -1,4 +1,4 @@
-# 🧠 Neural Network Playground
+# 🧠 Neural Network Playground : https://symphonious-dolphin-a664bc.netlify.app/
 > **Your Interactive AI Laboratory** – Build, Train, and Visualize Neural Networks in Real-Time
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
