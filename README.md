@@ -229,11 +229,11 @@ Toggle between light and dark themes for comfortable learning at any time of day
 git clone https://github.com/harshadpy/neural-network-playground.git
 
 # Install dependencies
-cd neural-network-playground
+cd project
 npm install
 
 # Start the development server
-npm start
+npm run dev
 ```
 
 ### **Docker Support** 🐳
